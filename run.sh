@@ -8,7 +8,7 @@
 #    ./run.sh
 #
 #  Override anything by exporting it first:
-#    PORT=8080 DATA_DIR=/var/lib/keepnet ./run.sh
+#    PORT=8081 DATA_DIR=/var/lib/keepnet ./run.sh
 # ---------------------------------------------------------------------------
 set -euo pipefail
 
