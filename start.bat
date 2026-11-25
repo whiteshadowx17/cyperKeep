@@ -2,14 +2,14 @@
 setlocal
 
 REM ---------------------------------------------------------------------------
-REM  KeepNet launcher for Windows.
+REM  Keep.Cyper launcher for Windows.
 REM  Installs dependencies on first run, starts the server, and opens a browser.
 REM ---------------------------------------------------------------------------
 
 cd /d "%~dp0"
 
 echo.
-echo   KeepNet - self-hosted notes
+echo   Keep.Cyper - self-hosted notes
 echo   --------------------------
 echo.
 
@@ -46,5 +46,5 @@ start "" "http://localhost:%PORT%"
 call npm start
 
 echo.
-echo   KeepNet has stopped.
+echo   Keep.Cyper has stopped.
 pause

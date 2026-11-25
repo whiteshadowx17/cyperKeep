@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # ---------------------------------------------------------------------------
-#  KeepNet launcher for macOS and Linux.
+#  Keep.Cyper launcher for macOS and Linux.
 #  Installs dependencies on first run and starts the server.
 # ---------------------------------------------------------------------------
 set -euo pipefail
@@ -22,7 +22,7 @@ fi
 PORT="${PORT:-3000}"
 
 echo
-echo "  KeepNet - self-hosted notes"
+echo "  Keep.Cyper - self-hosted notes"
 echo "  --------------------------"
 echo
 

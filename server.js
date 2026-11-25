@@ -137,7 +137,7 @@ function localAddresses() {
 function banner() {
   const lines = [
     '',
-    '  KeepNet - self-hosted notes',
+    '  Keep.Cyper - self-hosted notes',
     '  ------------------------',
     `  Local:    http://localhost:${PORT}`,
   ];
@@ -163,7 +163,7 @@ function banner() {
  */
 if (process.argv.includes('--print-addresses')) {
   const addrs = localAddresses();
-  console.log(`\n  KeepNet is configured for port ${PORT}\n`);
+  console.log(`\n  Keep.Cyper is configured for port ${PORT}\n`);
   console.log(`  http://localhost:${PORT}`);
   for (const { interface: iface, address } of addrs) {
     console.log(`  http://${address}:${PORT}    (${iface})`);

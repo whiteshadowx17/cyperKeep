@@ -2,7 +2,7 @@
 # ---------------------------------------------------------------------------
 #  Production launch wrapper for a VPS or server deployment.
 #
-#  Sets sensible defaults, then starts KeepNet. Intended to be run from a
+#  Sets sensible defaults, then starts Keep.Cyper. Intended to be run from a
 #  systemd unit or a process supervisor rather than by hand.
 #
 #    ./run.sh
@@ -31,7 +31,7 @@ fi
 mkdir -p "$KEEPNET_DATA_DIR"
 
 echo
-echo "  KeepNet starting"
+echo "  Keep.Cyper starting"
 echo "    port:     $PORT"
 echo "    data dir: $KEEPNET_DATA_DIR"
 if [ -n "${KEEPNET_PASSWORD:-}" ]; then

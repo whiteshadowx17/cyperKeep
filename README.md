@@ -1,4 +1,4 @@
-# KeepNet
+# Keep.Cyper
 
 A self-hosted Google Keep clone that runs on your own machine and is reachable
 from **any device on your local network** through your server's IP address.
@@ -15,7 +15,7 @@ database on the machine running the server.
        └──────────────────┼──────────────────┘
                           │  http://192.168.50.72:3000
                     ┌─────▼──────┐
-                    │   KeepNet  │  Node.js + SQLite
+                    │   Keep.Cyper  │  Node.js + SQLite
                     │   server   │  0.0.0.0:3000
                     └────────────┘
 ```
@@ -32,7 +32,7 @@ npm start
 On startup the server prints the URLs other devices should use:
 
 ```
-  KeepNet — self-hosted notes
+  Keep.Cyper — self-hosted notes
   ------------------------
   Local:    http://localhost:3000
   Network:  http://192.168.50.72:3000   (Ethernet)
@@ -123,7 +123,7 @@ node server.js --print-addresses
 **Windows:** run `allow-firewall.ps1` (right-click → *Run with PowerShell*, or
 `powershell -ExecutionPolicy Bypass -File .\allow-firewall.ps1`). It
 self-elevates and adds a rule scoped to the Private/Domain profiles, so
-KeepNet is not exposed on public Wi-Fi.
+Keep.Cyper is not exposed on public Wi-Fi.
 
 Or manually, in an **Administrator** PowerShell:
 
@@ -191,7 +191,7 @@ wrong passwords locks that client out for five minutes. Passwords are compared
 in constant time.
 
 > **Set this before exposing the app to the internet.** On a VPS, an
-> unauthenticated KeepNet means anyone who finds the URL can read and delete
+> unauthenticated Keep.Cyper means anyone who finds the URL can read and delete
 > your notes.
 
 ### Run as a background service (Windows)
@@ -221,7 +221,7 @@ Create `/etc/systemd/system/keepnet.service`:
 
 ```ini
 [Unit]
-Description=KeepNet self-hosted notes
+Description=Keep.Cyper self-hosted notes
 After=network.target
 
 [Service]
@@ -405,7 +405,7 @@ Create `/etc/systemd/system/keepnet.service`:
 
 ```ini
 [Unit]
-Description=KeepNet self-hosted notes
+Description=Keep.Cyper self-hosted notes
 After=network.target
 
 [Service]

@@ -64,7 +64,7 @@ async function main() {
 
   const pinned = await post('/api/notes', {
     title: '⚡ Server details',
-    body: 'The KeepNet server runs on the home LAN.\n\n**Address:** `http://192.168.50.72:3000`\n\nStart it with `npm start` from the project directory.',
+    body: 'The Keep.Cyper server runs on the home LAN.\n\n**Address:** `http://192.168.50.72:3000`\n\nStart it with `npm start` from the project directory.',
     color: 'orange',
   });
   await patch(`/api/notes/${pinned.note.id}`, { pinned: true });

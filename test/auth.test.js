@@ -48,7 +48,7 @@ async function waitForServer(timeoutMs = 20000) {
 }
 
 async function run() {
-  console.log('\nKeepNet auth tests\n');
+  console.log('\nKeep.Cyper auth tests\n');
 
   const child = spawn(process.execPath, ['server.js'], {
     cwd: path.join(__dirname, '..'),
@@ -95,7 +95,7 @@ async function run() {
     check('authenticated page load works', okPage.status === 200, `status ${okPage.status}`);
     check(
       'authenticated page serves the app shell',
-      (await okPage.text()).includes('KeepNet')
+      (await okPage.text()).includes('Keep.Cyper')
     );
 
     // -------------------------------------------------------- wrong creds

@@ -1,8 +1,8 @@
 # ---------------------------------------------------------------------------
-#  Allow KeepNet through the Windows Firewall.
+#  Allow Keep.Cyper through the Windows Firewall.
 #
 #  Run this ONCE, as Administrator. It will:
-#    1. add an inbound rule for the port KeepNet listens on
+#    1. add an inbound rule for the port Keep.Cyper listens on
 #    2. open the app in the default browser
 #
 #  Right-click this file and choose "Run as administrator", or run:
@@ -40,7 +40,7 @@ if (-not $isAdmin) {
 }
 
 Write-Host ''
-Write-Host '  KeepNet - firewall setup' -ForegroundColor Cyan
+Write-Host '  Keep.Cyper - firewall setup' -ForegroundColor Cyan
 Write-Host '  ------------------------'
 Write-Host ''
 
@@ -55,7 +55,7 @@ Write-Host "  Adding inbound rule for TCP port $port..."
 
 New-NetFirewallRule `
     -DisplayName $ruleName `
-    -Description 'Self-hosted notes server (KeepNet) - LAN access' `
+    -Description 'Self-hosted notes server (Keep.Cyper) - LAN access' `
     -Direction Inbound `
     -Action Allow `
     -Protocol TCP `
@@ -66,11 +66,11 @@ New-NetFirewallRule `
 Write-Host "  Rule '$ruleName' added for TCP $port (Private and Domain profiles)." -ForegroundColor Green
 Write-Host ''
 Write-Host '  Note: the rule applies to Private/Domain networks only, so it does'
-Write-Host '  not expose KeepNet on public (coffee-shop) Wi-Fi.' -ForegroundColor DarkGray
+Write-Host '  not expose Keep.Cyper on public (coffee-shop) Wi-Fi.' -ForegroundColor DarkGray
 Write-Host ''
 
 # Show the addresses to use.
-Write-Host '  Reach KeepNet at:' -ForegroundColor Cyan
+Write-Host '  Reach Keep.Cyper at:' -ForegroundColor Cyan
 try {
     $nets = Get-NetIPAddress -AddressFamily IPv4 -ErrorAction Stop |
         Where-Object { $_.IPAddress -notlike '127.*' -and $_.IPAddress -notlike '169.254.*' }
@@ -84,7 +84,7 @@ try {
 
 Write-Host ''
 Start-Process "http://localhost:$port"
-Write-Host '  Opening KeepNet in your browser.'
+Write-Host '  Opening Keep.Cyper in your browser.'
 Write-Host ''
 
 pause

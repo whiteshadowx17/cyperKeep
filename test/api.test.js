@@ -1,7 +1,7 @@
 'use strict';
 
 /**
- * Integration test for the KeepNet API.
+ * Integration test for the Keep.Cyper API.
  * Usage:  node test/api.test.js        (server must be running on BASE)
  */
 
@@ -41,7 +41,7 @@ async function req(method, path, body, raw = false) {
 }
 
 async function run() {
-  console.log('\nKeepNet API tests\n');
+  console.log('\nKeep.Cyper API tests\n');
 
   // Notes created by this run, so cleanup never touches real user data.
   const owned = new Set();

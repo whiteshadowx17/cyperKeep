@@ -5,7 +5,7 @@ const crypto = require('node:crypto');
 /**
  * Optional HTTP Basic authentication.
  *
- * KeepNet is designed to be open to the local network, which is fine on a
+ * Keep.Cyper is designed to be open to the local network, which is fine on a
  * LAN but not on a public VPS. Setting KEEPNET_PASSWORD turns on a single
  * shared password for the whole app.
  *
@@ -17,7 +17,7 @@ const crypto = require('node:crypto');
  * EventSource stream keeps working.
  */
 
-const REALM = 'KeepNet';
+const REALM = 'Keep.Cyper';
 
 function parseBasic(header) {
   if (typeof header !== 'string') return null;
@@ -140,13 +140,13 @@ function createAuthMiddleware() {
     res.status(401).send(
       '<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">' +
         '<meta name="viewport" content="width=device-width,initial-scale=1">' +
-        '<title>KeepNet - Sign in</title>' +
+        '<title>Keep.Cyper - Sign in</title>' +
         '<style>body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;' +
         'background:#04070f;color:#d8f5ff;display:grid;place-items:center;height:100vh;margin:0}' +
         'div{text-align:center;padding:24px}' +
         'h1{font-size:20px;font-weight:500;letter-spacing:.5px;margin:0 0 8px}' +
         'p{color:#7fd4e8;font-size:14px;margin:0}</style></head><body><div>' +
-        '<h1>KeepNet</h1><p>Sign in to continue.</p></div></body></html>'
+        '<h1>Keep.Cyper</h1><p>Sign in to continue.</p></div></body></html>'
     );
   };
 
