@@ -1,6 +1,6 @@
 # Keep.Cyper
 
-A self-hosted Google Keep clone that runs on your own machine and is reachable
+A self-hosted Keep clone that runs on your own machine and is reachable
 from **any device on your local network** through your server's IP address.
 
 No cloud, no accounts, no external services. Notes live in a local SQLite
